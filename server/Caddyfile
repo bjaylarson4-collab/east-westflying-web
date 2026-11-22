@@ -79,7 +79,7 @@
 		redir @alt25 https://shop.east-westflying.de/collections/fly-products 301
 		@alt26 path /produkt/fresh-breeze-vittorazi-moster /produkt/fresh-breeze-vittorazi-moster/
 		redir @alt26 https://shop.east-westflying.de/collections/paramotoren 301
-		@alt27 path /produkt/off-grid-motorschirm-gasgriff /produkt/off-grid-motorschirm-gasgriff/
+		@alt27 path /produkt/off-grid-motorschirm-gasgriff /produkt/off-grid-motorschirm-gasgriff/ /wp-content/uploads/2022/01/Manual-fuer-OffGrid.pdf /wp-content/uploads/2022/01/Manual-fuer-OffGrid.pdf/
 		redir @alt27 https://shop.east-westflying.de/products/off-grid-aviation-gasgriff-paramotor 301
 		@alt28 path /produkt/dudek-cabrio /produkt/dudek-cabrio/
 		redir @alt28 https://shop.east-westflying.de/products/dudek-cabrio 301
@@ -107,12 +107,14 @@
 		redir @alt39 https://shop.east-westflying.de/products/gin-concertina-kompressionssack 301
 		@alt40 path /produkt/gin-gliders-flight-deck-classic /produkt/gin-gliders-flight-deck-classic/ /produkt/ppg-float /produkt/ppg-float/ /produkt/fast-packing-rucksack /produkt/fast-packing-rucksack/ /produkt/gin-gliders-soft-shackle /produkt/gin-gliders-soft-shackle/ /produkt/smart-case /produkt/smart-case/ /produkt/gin-gliders-g-wrap-schlauchtuch /produkt/gin-gliders-g-wrap-schlauchtuch/ /produkt-kategorie/ppgsmoke /produkt-kategorie/ppgsmoke/
 		redir @alt40 https://shop.east-westflying.de/collections/zubehoer 301
-		@alt41 path /produkt-kategorie/nvolo-helme-und-headsets/nvolo-brille /produkt-kategorie/nvolo-helme-und-headsets/nvolo-brille/
-		redir @alt41 https://shop.east-westflying.de/collections/helm-brillen 301
-		@alt42 path /produkt-kategorie/nvolo-helme-und-headsets/nvolo-visier /produkt-kategorie/nvolo-helme-und-headsets/nvolo-visier/ /produkt-kategorie/nvolo/nvolo-visier /produkt-kategorie/nvolo/nvolo-visier/
-		redir @alt42 https://shop.east-westflying.de/collections/helm-visiere 301
-		@alt43 path /produkt-kategorie/nvolo-zubehoer /produkt-kategorie/nvolo-zubehoer/
-		redir @alt43 https://shop.east-westflying.de/collections/helm-zubehoer-ersatzteile 301
+		@alt41 path /produkt-kategorie/motoren-trikes/scout_paramotor /produkt-kategorie/motoren-trikes/scout_paramotor/
+		redir @alt41 https://shop.east-westflying.de/collections/scout 301
+		@alt42 path /produkt-kategorie/nvolo-helme-und-headsets/nvolo-brille /produkt-kategorie/nvolo-helme-und-headsets/nvolo-brille/
+		redir @alt42 https://shop.east-westflying.de/collections/helm-brillen 301
+		@alt43 path /produkt-kategorie/nvolo-helme-und-headsets/nvolo-visier /produkt-kategorie/nvolo-helme-und-headsets/nvolo-visier/ /produkt-kategorie/nvolo/nvolo-visier /produkt-kategorie/nvolo/nvolo-visier/
+		redir @alt43 https://shop.east-westflying.de/collections/helm-visiere 301
+		@alt44 path /produkt-kategorie/nvolo-zubehoer /produkt-kategorie/nvolo-zubehoer/
+		redir @alt44 https://shop.east-westflying.de/collections/helm-zubehoer-ersatzteile 301
 		redir /termine/motorschirmfliegen-in-der-toskana* /termine-motorschirmfliegen-in-der-toskana/ 301
 		redir /wp-content/uploads/* /dulv-formulare-motorschirm/ 301
 		redir /das-team/* /ueber-mich/ 301

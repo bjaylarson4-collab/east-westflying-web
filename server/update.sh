@@ -2,6 +2,7 @@
 # Holt den neuesten Stand aus GitHub, baut die Seite und schaltet sie live.
 # Läuft auf dem Server alle zwei Minuten (systemd-Timer ewf-update).
 set -eu
+PING=0
 REPO=/opt/ewf/repo
 WWW=/opt/ewf/www
 
@@ -23,6 +24,7 @@ if ! { [ -L "$WWW/current" ] && [ "$(readlink "$WWW/current")" = "r-$NEW" ]; }; 
   # Nur die letzten drei Stände behalten
   ls -1dt "$WWW"/r-* | tail -n +4 | xargs -r rm -rf
   echo "live: $NEW"
+  PING=1
 fi
 
 # Auslagerungsspeicher (1 GB) einmalig anlegen: Der Server hat nur 1 GB Arbeitsspeicher,
@@ -58,7 +60,17 @@ if ! cmp -s server/Caddyfile /opt/ewf/Caddyfile; then
     cp server/Caddyfile /opt/ewf/Caddyfile
     docker restart ewf-caddy >/dev/null
     echo "ok $(date -u +%FT%TZ)" > "$WWW/current/caddy-check.txt"
+    PING=1
   else
     { echo "FEHLER $(date -u +%FT%TZ) - bisherige Einstellungen bleiben aktiv"; tail -5 /opt/ewf/caddy-check.log; } > "$WWW/current/caddy-check.txt"
   fi
+fi
+
+# Bing & Co. per IndexNow über den neuen Stand informieren (tools/indexnow.py).
+# Solange die Domain noch nicht auf diesen Server zeigt, wird bei jedem Lauf erneut geprüft.
+I="$WWW/current/indexnow-check.txt"
+if [ "$PING" = 1 ] || [ ! -f "$I" ] || grep -q '^übersprungen' "$I"; then
+  [ "$PING" = 1 ] && sleep 20   # Webserver nach Neustart Zeit für Zertifikat geben
+  python3 tools/indexnow.py > "$I.tmp" 2>&1 || true
+  mv "$I.tmp" "$I"
 fi

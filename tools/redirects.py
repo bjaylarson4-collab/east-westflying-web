@@ -95,6 +95,7 @@ EXACT = [
     ("/produkt/motorschirmreise-begleitperson-toskana", "/termine-motorschirmfliegen-in-der-toskana/"),
     ("/produkt-kategorie/motoren-trikes/parajet", C("parajet")),
     ("/produkt-kategorie/motoren-trikes/fly_products", C("fly-products")),
+    ("/produkt-kategorie/motoren-trikes/scout_paramotor", C("scout")),
     ("/produkt-kategorie/nvolo-helme-und-headsets/nvolo-helme", C("nvolo-helme")),
     ("/produkt-kategorie/nvolo-helme-und-headsets/nvolo-brille", C("helm-brillen")),
     ("/produkt-kategorie/nvolo-helme-und-headsets/nvolo-headset", C("helm-headsets-funk")),
@@ -103,6 +104,8 @@ EXACT = [
     ("/produkt-kategorie/nvolo/nvolo-helme", C("nvolo-helme")),
     ("/produkt-kategorie/nvolo-zubehoer", C("helm-zubehoer-ersatzteile")),
     ("/produkt-kategorie/ppgsmoke", C("zubehoer")),
+    # Off-Grid-Handbuch: in Bing viel gefunden und von Copilot zitiert -> Gasgriff im Shop
+    ("/wp-content/uploads/2022/01/Manual-fuer-OffGrid.pdf", P("off-grid-aviation-gasgriff-paramotor")),
 ]
 # Ganze Bereiche (Präfix), nach den genauen Adressen geprüft; Reihenfolge zählt
 PREFIX = [
