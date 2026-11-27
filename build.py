@@ -61,7 +61,7 @@ PAGES = [
       "Shownotes zur Popopropeller-Folge mit Björn Souren von Helix: 2-Blatt oder 3-Blatt, groß oder klein, Auswahl, Pflege und Schäden am Paramotor-Propeller.",
       "Propeller am Motorschirm"),
     P("gleitschirm-mit-motor", "gleitschirm-mit-motor.html", "Gleitschirm mit Motor: Schein, Kosten & Ablauf erklärt",
-      "Paragleiter mit Motor einfach erklärt: wie ein Motorschirm fliegt, Fußstart oder Trike, welchen Flugschein du brauchst und was Motorschirmfliegen kostet.",
+      "Paragleiter mit Motor einfach erklärt: wie ein Motorschirm fliegt, Fußstart oder Trike, welchen Schein du brauchst und was er kostet, mit echten Preisen.",
       "Gleitschirm mit Motor"),
     P("dulv-formulare-motorschirm", "dulv.html", "DULV-Formulare für die Motorschirm-Ausbildung | East-Westflying",
       "Die DULV-Formulare für die Motorschirm-Lizenz auf einen Blick: Ausbildungsmeldung, Grundausbildung Doppelsitzer, Antrag auf Lizenz und Mitgliedschaft.",
